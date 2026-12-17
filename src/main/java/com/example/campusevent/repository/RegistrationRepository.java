@@ -1,0 +1,7 @@
+package com.example.campusevent.repository;
+
+import com.example.campusevent.model.Registration;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface RegistrationRepository extends JpaRepository<Registration, Long> {
+}
